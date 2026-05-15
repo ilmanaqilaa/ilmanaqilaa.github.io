@@ -372,6 +372,11 @@ h3 {
 
 .card {
   margin-bottom: 60px;
+  transition: .5s;
+}
+
+.card:hover {
+  transform: translateY(-15px);
 }
 
 .card .role {
