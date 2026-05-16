@@ -697,4 +697,8 @@ small {
   #intro.section {
     background-position-x: 30%;
   }
+
+  .container flow-text{
+    margin-top: 0;
+  }
 }
